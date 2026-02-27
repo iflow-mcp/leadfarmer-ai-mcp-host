@@ -1,8 +1,11 @@
 {
-  "name": "mcp-server-example",
+  "name": "@iflow-mcp/leadfarmer-ai-mcp-server-example",
   "version": "1.0.0",
   "type": "module",
   "description": "A CLI for Anthropic using MCP as the protocol for tool calling",
+  "bin": {
+    "iflow-mcp-leadfarmer-ai-mcp-server-example": "./dist/mcp-server-example.js"
+  },
   "scripts": {
     "start": "npm run build && node ./dist/cli.js",
     "build": "tsc && chmod 755 dist/cli.js dist/mcp-server-example.js",
